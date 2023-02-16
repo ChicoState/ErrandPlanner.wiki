@@ -1,1 +1,1 @@
-- [https://github.com/ChicoState/ErrandPlanner/wiki/Developing-ErrandPlanner](Developing ErrandPlanner)
+- [Developing ErrandPlanner](https://github.com/ChicoState/ErrandPlanner/wiki/Developing-ErrandPlanner)
