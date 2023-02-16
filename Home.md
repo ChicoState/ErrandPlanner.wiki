@@ -1,1 +1,1 @@
-Welcome to the ErrandPlanner wiki!
+- [https://github.com/ChicoState/ErrandPlanner/wiki/Developing-ErrandPlanner](Developing ErrandPlanner)
