@@ -6,7 +6,7 @@ Once both are installed, you will need to [fork](https://docs.github.com/en/get-
 
 ## Developing
 
-Once you have all of the above steps complete, you will need to [create a feature branch]() and then create your virtual environment.
+Once you have all of the above steps complete, you will need to [create a feature branch](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) and then create your virtual environment.
 
 ### Creating a Virtual Environment
 
